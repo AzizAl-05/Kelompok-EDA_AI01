@@ -12,9 +12,9 @@ Proyek tim untuk menganalisis apakah kepadatan penduduk dan letak pulau berkaita
 
 | No | Nama | Peran saat ini |
 |----|------|----------------|
-| 1 | Abdul Aziz Al Palembani | Analis |
+| 1 | Abdul Aziz Al Palembani | Data Engineer |
 | 2 | Fahri Mulyadi | Penulis |
-| 3 | Lukman Maruf | Data Engineer |
+| 3 | Lukman Maruf | Analis |
 | 4 | Nicha Amelia SRG | Koordinator |
 
 ### Pembagian peran per milestone
