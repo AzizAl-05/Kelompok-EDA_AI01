@@ -2,7 +2,7 @@
 
 Berkas mentah: `data/raw/covid_19_indonesia_time_series_all.csv` (31.822 baris × 38 kolom; 1 Maret 2020 – 16 September 2022). Satu baris = satu lokasi (provinsi atau total nasional) pada satu tanggal.
 
-Kolom *deskripsi*, *skala*, *kategori data pribadi*, dan *tindakan* berasal dari kamus data M1 tim (`arsip/m1/data_dictionary_m1_asli.csv`). Kolom *tipe*, *satuan*, dan *sumber* ditambahkan agar memenuhi syarat panduan (nama, tipe, satuan, deskripsi, sumber).
+Kolom *deskripsi*, *skala*, *kategori data pribadi*, dan *tindakan* berasal dari kamus data M1 tim (`data/processed/data_dictionary_m1.csv`). Kolom *tipe*, *satuan*, dan *sumber* ditambahkan agar memenuhi syarat panduan (nama, tipe, satuan, deskripsi, sumber).
 
 **Catatan sumber:** Data Card Kaggle menyebut data dikompilasi dari covid19.go.id, kemendagri.go.id, bps.go.id, dan bnpb-inacovid19.hub.arcgis.com, tanpa menyatakan sumber per kolom. Atribusi per kolom di bawah adalah pembacaan tim dan perlu diverifikasi.
 
